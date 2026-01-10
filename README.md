@@ -36,8 +36,6 @@
 
 ## 🚀 Projetos em destaque
 
-* **ACADEMIA FITLIFE** — feito somente com js e css puro. ([Repositório](https://github.com/joseph2reis/academia-fitlife))
-
 ---
 
 ## 📊 Estatísticas
