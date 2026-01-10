@@ -47,7 +47,7 @@ Tenho experiência com:
 
 ## ⚙️ Projetos em Destaque
 
-*(adicione futuramente — posso montar se quiser)*
+*(breve)*
 
 ---
 
